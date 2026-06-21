@@ -1,0 +1,7 @@
+venv/
+ai_env/
+__pycache__/
+*.pyc
+
+generated_music.mid
+music_model.h5
